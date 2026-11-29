@@ -44,3 +44,6 @@ paper's.
 The other results in the paper (World Cup transfer, the spatial ablation, the game
 state analysis) use datasets that are too large to commit. They are rebuilt with
 `run.py download`, `features`, `pool` and `datasets`.
+
+##The paper
+The full paper is in this repo as 'ds340w-paper.pdf' (methodology, results, limitations, etc.)
