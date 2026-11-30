@@ -46,4 +46,4 @@ state analysis) use datasets that are too large to commit. They are rebuilt with
 `run.py download`, `features`, `pool` and `datasets`.
 
 ## The paper
-The full paper is in this repo as 'ds340w-paper.pdf' (methodology, results, limitations, etc.)
+The full paper is in this repo as 'MPCITS.pdf' (methodology, results, limitations, etc.)
